@@ -12,7 +12,7 @@ const app  = express()
 const PORT = process.env.PORT || 8000
 
 app.use(cors({
-    origin: ["https://blog-website-frontend-ecru.vercel.app/"]
+    origin: ["'https://blog-website-frontend-csgsdyj9n-varunmuchanapallys-projects.vercel.app',"]
 }))
 app.use(express.json({ limit: '10mb' }))
 
